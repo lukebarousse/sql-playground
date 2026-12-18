@@ -22,7 +22,7 @@ Analytics course. Live at sql.lukebarousse.com. Deploy steps: `DEPLOY.md`.
 - Local build fails with `@rollup/rollup-darwin-arm64` missing: run
   `npm i @rollup/rollup-darwin-arm64`, but do NOT commit it to `package.json`. It breaks
   the Linux build on Cloudflare.
-- Cloudflare Pages: build command `npm run build`, output directory exactly `dist` (a
+- Cloudflare Pages (settings: `DEPLOY.md`): output directory exactly `dist` (a
   leading space gives "Output directory not found"), env `NODE_VERSION=22`. Pushes to
   `master` deploy automatically.
 - `build.sourcemap: false` in `vite.config.js` stays: the vendor map is ~25 MB and hits
