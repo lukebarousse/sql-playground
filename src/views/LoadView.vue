@@ -48,7 +48,7 @@ export default {
 
     // Short dataset link: /#/d/:id (or ?dataset=id) resolves to a dataset
     // defined in datasets.json, so course links can stay short.
-    const datasetId = this.$route.params.id || this.$route.query.dataset
+    const datasetId = this.$route.params?.id || this.$route.query.dataset
     if (datasetId && !dataUrl) {
       const config = await loadConfig()
       const dataset = config.datasets.find(d => d.id === datasetId)
